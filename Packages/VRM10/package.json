@@ -33,5 +33,12 @@
       "description": "Experimental cloth implementation",
       "path": "Samples~/ClothSample"
     }
-  ]
+  ],
+	"vpmDependencies": {
+		"com.vrmc.gltf": "0.131.0"
+	},
+	"legacyFolders": {
+		"Assets/VRM": "75d26f96621a132458dec4d8f64e1e38"
+	}
+
 }

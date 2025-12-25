@@ -23,5 +23,15 @@
       "description": "UniGLTF runtime loader sample",
       "path": "Samples~/GltfViewer"
     }
+  ],
+  "vpmDependencies": {
+	},
+  "legacyFolders": {
+    "Assets/UniGLTF": "49e44e391b2db4e41bd32306cf7c7af5",
+    "Assets/MeshUtility": "f11c20c3f50e40b4f8f6259f8e0886e0",
+    "Assets/VRMShaders": "503ae90aee4d0224db69e4e74762223b"
+  },
+  "legacyPackages": [
+    "com.vrmc.vrmshaders"
   ]
 }
